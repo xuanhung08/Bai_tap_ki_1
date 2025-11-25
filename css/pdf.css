@@ -1,0 +1,66 @@
+/* thẻ body */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f9fc;
+  text-align: center;
+  margin: 40px;
+}
+
+/* khối báo cáo */
+#baoCaoPDF {
+  display: block; 
+  margin-top: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 30px;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tiêu đề báo cáo */
+#baoCaoPDF h2 {
+  color: #2e7d32;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 8px;
+}
+
+
+
+/* Nội dung báo cáo */
+#baoCaoPDF p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* Nét kẻ ngăn cách */
+hr {
+  border: 0;
+  border-top: 1px dashed #ccc;
+  margin: 15px 0;
+}
+
+/* Chữ ký */
+.signature {
+  text-align: right;
+  margin-top: 30px;
+  font-style: italic;
+}
+
+/* quay lai */
+.quaylaitrangchu{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;  /* màu xanh */
+    color: white;               /* chữ trắng */
+    border-radius: 8px;         /* bo viền */
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+/* Hover nhẹ */
+.pdf-button:hover {
+    background-color: #45a049; /* xanh đậm hơn khi hover */
+}

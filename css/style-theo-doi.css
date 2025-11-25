@@ -1,0 +1,267 @@
+/* Các biến CSS cơ bản */
+:root {
+    --main-bg-color: #f0f8ff;
+    --primary-color: #4CAF50;
+    --primary-hover: #45a049;
+    --secondary-color: #2196F3;
+    --text-color: #333;
+    --card-padding: 20px;
+    --card-radius: 15px;
+    --container-gap: 25px;
+    --footer-bg-color: #333;
+    --footer-text-color: #fff;
+}
+
+/* Rs */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+header {
+    background: linear-gradient(90deg, #43a047, #66bb6a);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+
+/* sua anh header */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+   
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+nav a:hover, nav a.narbar {
+    background-color: rgba(255,255,255,0.2);
+}
+
+
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+
+.company-info h1 {
+    font-size: 1.5em;
+    color: var(--main-bg-color);
+    margin: 0;
+    font-weight: 700;
+}
+
+.company-info p {
+    font-size: 0.9em;
+    color: black;
+    font-style: italic;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+
+/* MAIN LAYOUT */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* KHỐI THỐNG KÊ */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    flex: 1 1 30%;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.value {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+/* BẢG */
+.form-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #43a047;
+}
+
+button {
+    background-color: #43a047;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2e7d32;
+}
+
+/*PHẦN MỤC TIÊU */
+.goal-section {
+    background: #e8f5e9;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.goal-section ul {
+    list-style: "✅ ";
+    padding-left: 20px;
+}
+
+/* BẢNG LỊCH sỬ */
+.table-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background: #e3f2fd;
+    padding: 10px;
+    color: #1565c0;
+}
+
+td {
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+/*KHỐI GỢI Ý  */
+.tips-section {
+    background: #fff8e1;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tip-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tip {
+    background: white;
+    flex: 1 1 30%;
+    padding: 20px; 
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}

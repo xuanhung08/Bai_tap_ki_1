@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Sức khỏe</title>
+    <link rel="stylesheet" href="./css/style-index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="./images/benhvien.jpg" alt="Logo Bệnh viện" class="logo">
+                <div class="company-info">
+                    <h1>BỆNH VIỆN 504</h1>
+                    <p>"Sức khỏe của bạn là hạnh phúc của chúng tôi"</p>
+                </div>
+            </div>
+
+            <nav class="navbar">
+                <a href="index.html" class="active">Trang chủ</a>
+                <a href="theo-doi.html">Theo dõi</a>
+                <a href="bao-cao.html">Báo cáo</a>
+                <a href="#contact">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Main Dashboard -->
+    <main class="container">
+
+        <!-- Form thêm dữ liệu -->
+        <section class="card add-data">
+            <h2>Thêm dữ liệu hôm nay</h2>
+            <form>
+                <div class="form-row">
+                    <label> Cân nặng (kg)</label>
+                    <input type="number" placeholder="68" required>
+                </div>
+                <div class="form-row">
+                    <label>Huyết áp (mmHg)</label>
+                    <input type="text" placeholder="120/80" required>
+                </div>
+                <div class="form-row">
+                    <label>Nhịp tim (bpm)</label>
+                    <input type="number" placeholder="75" required>
+                </div>
+                <button type="submit">Lưu dữ liệu</button>
+            </form>
+        </section>
+
+        <!-- Card Cân nặng -->
+        <section class="card stat">
+            <h2>Cân nặng</h2>
+            <p class="value">68 kg</p>
+            <div class="bar">
+                <span style="--val:68%;"></span>
+            </div>
+            <p class="tip">Ăn uống lành mạnh,tập thể dục thường xuyên</p>
+        </section>
+
+        <!-- khối Huyết áp -->
+        <section class="card stat">
+            <h2>Huyết áp</h2>
+            <p class="value">120/80 mmHg</p>
+            <div class="bar">
+                <span style="--val:70%;"></span>
+            </div>
+            <p class="tip">Uống đủ nước,Thư giãn giảm stress</p>
+        </section>
+
+        <!-- khối Nhịp tim -->
+        <section class="card stat">
+            <h2>Nhịp tim</h2>
+            <p class="value">75 bpm</p>
+            <div class="bar">
+                <span style="--val:75%; background-color:#FF5722;"></span>
+            </div>
+            <p class="tip">Tập thể thao nhẹ,Ngủ đủ giấc</p>
+        </section>
+
+        <!-- Biểu đồ tổng hợp -->
+        <section class="card chart">
+            <h2>Biểu đồ tuần</h2>
+            <div class="bar multi">
+                <span style="--val:68%; background-color:#4CAF50;">🏋️ Cân nặng</span>
+            </div>
+            <div class="bar multi">
+                <span style="--val:70%; background-color:#2196F3;">💓 Huyết áp</span>
+            </div>
+            <div class="bar multi">
+                <span style="--val:75%; background-color:#FF5722;">❤️ Nhịp tim</span>
+            </div>
+            <p class="tip">Dữ liệu cập nhật từ 7 ngày gần nhất</p>
+        </section>
+
+        <!-- sơ đồ -->
+        <section class="card mini-chart">
+            <h2>Sơ đồ dữ liệu hàng ngày</h2>
+            <div class="daily-bars">
+                <div class="day"><span style="height:60%; background-color:#4CAF50;"></span><small>Mon</small></div>
+                <div class="day"><span style="height:65%; background-color:#4CAF50;"></span><small>Tue</small></div>
+                <div class="day"><span style="height:68%; background-color:#4CAF50;"></span><small>Wed</small></div>
+                <div class="day"><span style="height:70%; background-color:#4CAF50;"></span><small>Thu</small></div>
+                <div class="day"><span style="height:66%; background-color:#4CAF50;"></span><small>Fri</small></div>
+                <div class="day"><span style="height:64%; background-color:#4CAF50;"></span><small>Sat</small></div>
+                <div class="day"><span style="height:68%; background-color:#4CAF50;"></span><small>Sun</small></div>
+            </div>
+        </section>
+
+    </main>
+    <footer id="contact">
+        <div class="contact">
+
+
+            <!-- Liên hệ  -->
+            <footer>
+                <div class="contact">
+                    <h2>Liên hệ với chúng tôi</h2>
+                    <form>
+                        <input type="text" placeholder="Họ và tên" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Số điện thoại" required>
+                        <button type="submit">Gửi thông tin</button>
+                    </form>
+                    <p>Địa chỉ: Yên Xá , Thanh Trì , Hà Nội</p>
+                </div>
+                <p> Xuân Hưng ✔️ </p>
+            </footer>
+</body>
+
+</html>

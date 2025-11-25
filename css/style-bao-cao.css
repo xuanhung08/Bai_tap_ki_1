@@ -1,0 +1,273 @@
+/* BIẾN ROOTT */
+:root {
+    --main-bg-color: #f0f8ff;
+    --primary-color: #4CAF50;
+    --primary-hover: #45a049;
+    --secondary-color: #2196F3;
+    --text-color: #333;
+    --card-padding: 20px;
+    --card-radius: 15px;
+    --container-gap: 25px;
+    --footer-bg-color: #333;
+    --footer-text-color: #fff;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BodyY */
+body {
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* HeaderR */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+header {
+    background: linear-gradient(90deg, #43a047, #66bb6a);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+
+/* sua anh header */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+   
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+nav a:hover, nav a.navbar {
+    background-color: rgba(255,255,255,0.2);
+}
+
+
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+.company-info h1 {
+    font-size: 1.5em;
+    color: var(--main-bg-color);
+    margin: 0;
+    font-weight: 700;
+}
+
+.company-info p {
+    font-size: 0.9em;
+    color: black;
+    font-style: italic;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+
+/* Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--container-gap);
+    padding: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Card cơ bản */
+.card {
+    background: linear-gradient(145deg, #ffffff, #e6f2ff);
+    padding: var(--card-padding);
+    border-radius: var(--card-radius);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+/* Nội dung thông tin */
+.info p {
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+/* Chỉ số và thanh biểu đồ */
+.value {
+    font-size: 1.6em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.bar {
+    background-color: #e0e0e0;
+    border-radius: 12px;
+    margin: 10px 0;
+    height: 28px;
+    overflow: hidden;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background-color: var(--primary-color);
+    border-radius: 12px;
+    line-height: 28px;
+    color: white;
+    text-align: right;
+    padding-right: 10px;
+    font-weight: bold;
+    animation: fillBar 1.5s forwards;
+}
+
+.bar.multi span {
+    font-size: 0.9em;
+}
+ 
+/* hiệu ứng */
+@keyframes fillBar {
+    to { width: var(--val); }
+}
+
+/* Gợi ý */
+.tip {
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* Xuất PDF */
+.export button {
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.export button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Footer */
+footer {
+    background-color: var(--footer-bg-color);
+    color: var(--footer-text-color);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer .contact {
+    margin-bottom: 15px;
+}
+
+footer form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+footer input {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    width: 200px;
+}
+
+footer button {
+    padding: 8px 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer button:hover {
+    background-color: var(--primary-hover);
+}
+
+
+
+
+/* nut tao pdf */
+.nuttaopdf {
+      display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;  
+    color: white;              
+    border-radius: 8px;         
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+/* Hover nhẹ */
+.pdf-button:hover {
+    background-color: #45a049; 
+}

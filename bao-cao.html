@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo cáo sức khỏe</title>
+    <link rel="stylesheet" href="./css/style-bao-cao.css">
+    
+</head>
+<body>
+    <!-- Dau -->
+    <header class="main-header">
+  <div class="header-container">
+    <div class="logo-section">
+      <img src="./images/benhvien.jpg" alt="Logo Bệnh viện" class="logo">
+      <div class="company-info">
+        <h1>BỆNH VIỆN 504</h1>
+        <p>TRANG BÁO CÁO</p>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <a href="index.html" class="active">Trang chủ</a>
+      <a href="theo-doi.html">Theo dõi</a>
+      <a href="bao-cao.html">Báo cáo</a>
+    </nav>
+  </div>
+</header>
+    </header>
+
+    <!-- Main -->
+    <main class="container" id="report-content">
+
+        <section class="card info">
+            <h2>Tổng quan sức khỏe</h2>
+            <p><strong>Họ tên:</strong> Nguyễn Xuân Hưng</p>
+            <p><strong>Tuổi:</strong> 25</p>
+            <p><strong>Ngày báo cáo:</strong> 08/11/2025</p>
+            <p><strong>Ghi chú:</strong> Sức khỏe ổn định, các chỉ số trong mức bình thường.</p>
+        </section>
+
+        <section class="card stat">
+            <h2>Cân nặng trung bình</h2>
+            <p class="value">68 kg</p>
+            <div class="bar">
+                <span style="--val:68%;"></span>
+            </div>
+            <p class="tip">Mục tiêu giữ cân nặng ổn định trong 3 tháng tới.</p>
+        </section>
+
+        <section class="card stat">
+            <h2>Huyết áp trung bình</h2>
+            <p class="value">120/80 mmHg</p>
+            <div class="bar">
+                <span style="--val:70%; background-color:#2196F3;"></span>
+            </div>
+            <p class="tip">Huyết áp ở mức lý tưởng – duy trì chế độ ăn và vận động hợp lý.</p>
+        </section>
+
+        <section class="card stat">
+            <h2>Nhịp tim trung bình</h2>
+            <p class="value">75 bpm</p>
+            <div class="bar">
+                <span style="--val:75%; background-color:#FF5722;"></span>
+            </div>
+            <p class="tip">Nhịp tim bình thường, không có dấu hiệu bất thường.</p>
+        </section>
+
+        <!-- Biểu đồ -->
+        <section class="card chart">
+            <h2>Biểu đồ xu hướng 7 ngày</h2>
+            <div class="bar multi">
+                <span style="--val:68%; background-color:#4CAF50;">🏋️ Cân nặng</span>
+            </div>
+            <div class="bar multi">
+                <span style="--val:70%; background-color:#2196F3;">💓 Huyết áp</span>
+            </div>
+            <div class="bar multi">
+                <span style="--val:75%; background-color:#FF5722;">❤️ Nhịp tim</span>
+            </div>
+            <p class="tip">Dữ liệu được cập nhật trong 7 ngày gần nhất.</p>
+        </section>
+
+        <!-- Nút xuất PDF -->
+        <section class="card export">
+            <h2 >Xuất báo cáo</h2>
+            <p>Nhấn nút dưới đây để tải báo cáo sức khỏe của bạn dưới dạng PDF.</p>
+           <a href="pdf.html" class="nuttaopdf" style="text-decoration: none;">Tạo PDF</a>
+           
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="contact">
+            <h2>Liên hệ với chúng tôi</h2>
+            <form>
+                <input type="text" placeholder="Họ và tên" required>
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Số điện thoại" required>
+                <button type="submit">Gửi thông tin</button>
+            </form>
+            <p>Địa chỉ: Yên Xá, Thanh Trì, Hà Nội</p>
+        </div>
+        <p>Xuân Hưng ✔️</p>
+    </footer>
+</body>
+</html>
